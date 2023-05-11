@@ -4,6 +4,7 @@ Homebrew needs Xcode Command Line Tools to be installed first:
 
 `% xcode-select --install`
 
+***
 After that, install Homebrew:
 
 `% /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
@@ -24,4 +25,5 @@ Install Vagrant QEMU provider plugin:
 
 `% vagrant plugin install vagrant-qemu`
 
-That's it. Continue to [Set-up](https://github.com/NatLibFi/NDL-VuFind2-Vagrant#set-up)
+***
+That's it. Continue to [Set-up](https://github.com/NatLibFi/NDL-VuFind2-Vagrant#set-up).
