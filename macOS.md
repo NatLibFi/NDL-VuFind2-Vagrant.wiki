@@ -44,6 +44,12 @@ That's it. Continue to [Set-up](https://github.com/NatLibFi/NDL-VuFind2-Vagrant#
 If the second option does not work/not enough permissions (e.g. centrally managed workstation) you can use RSync instead of SMB-sharing:
 * Change [QemuSharing](https://github.com/NatLibFi/NDL-VuFind2-Vagrant/blob/master/VagrantConf.rb.sample#L88) to `rsync`
 
+<br>
+
+You are set. Continue to [Use](https://github.com/NatLibFi/NDL-VuFind2-Vagrant/tree/master#use).
+
+---
+
 ### Apple M1/M2 Mac
 * Change [VMProvider](https://github.com/NatLibFi/NDL-VuFind2-Vagrant/blob/master/VagrantConf.rb.sample#L48) to `qemu`
 * Change [QemuHostCPU](https://github.com/NatLibFi/NDL-VuFind2-Vagrant/blob/master/VagrantConf.rb.sample#L82) to `arm`
@@ -51,3 +57,7 @@ If the second option does not work/not enough permissions (e.g. centrally manage
 
 If the second option does not work/not enough permissions (e.g. centrally managed workstation) you can use RSync instead of SMB-sharing:
 * Change [QemuSharing](https://github.com/NatLibFi/NDL-VuFind2-Vagrant/blob/master/VagrantConf.rb.sample#L88) to `rsync`
+
+<br>
+
+You are set. Continue to [Use](https://github.com/NatLibFi/NDL-VuFind2-Vagrant/tree/master#use).
