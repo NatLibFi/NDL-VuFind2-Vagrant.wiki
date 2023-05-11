@@ -1,3 +1,4 @@
+## Installation
 You can install Vagrant and QEMU however you wish. However, Homebrew is a convenient way to handle installations on macOS and is strongly recommended to make things simple.
 
 Homebrew needs Xcode Command Line Tools to be installed first:
@@ -27,3 +28,5 @@ Install Vagrant QEMU provider plugin:
 
 ***
 That's it. Continue to [Set-up](https://github.com/NatLibFi/NDL-VuFind2-Vagrant#set-up).
+
+## Configuration
