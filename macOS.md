@@ -46,7 +46,7 @@ If the second option does not work/not enough permissions (e.g. centrally manage
 
 <br>
 
-You are set. Continue to [Use](https://github.com/NatLibFi/NDL-VuFind2-Vagrant/tree/master#use).
+You are set. Continue to [Use](https://github.com/NatLibFi/NDL-VuFind2-Vagrant#use).
 
 ---
 
@@ -60,4 +60,4 @@ If the second option does not work/not enough permissions (e.g. centrally manage
 
 <br>
 
-You are set. Continue to [Use](https://github.com/NatLibFi/NDL-VuFind2-Vagrant/tree/master#use).
+You are set. Continue to [Use](https://github.com/NatLibFi/NDL-VuFind2-Vagrant#use).
