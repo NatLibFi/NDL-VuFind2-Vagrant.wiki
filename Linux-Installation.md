@@ -1,0 +1,53 @@
+Installation has been tested on Ubuntu based Linux Mint so at Debian derivatives should work. If using other type of Linux adjust to your needs
+
+First check for kvm compatibility:
+
+`$ sudo kvm-ok`
+
+if _kvm-ok_ command is not avalailable, try this (should see '1' or 'Y' or similar):
+
+`$ egrep -c '(vmx|svm)' /proc/cpuinfo`
+
+***
+If KVM is supported you can continue. If not, there is no point in continuing and you need to solve the the KVM support issue first.
+***
+
+Install KVM:
+
+`$ sudo apt -y install qemu-kvm`
+
+Install libvirt:
+
+`$ sudo apt -y install libvirt-dev bridge-utils libvirt-daemon-system libvirt-daemon virtinst bridge-utils libosinfo-bin libguestfs-tools virt-top`
+
+Add user to libvirt group:
+
+`$ sudo adduser $USER libvirt`
+
+**Note**: if $USER was not member of 'libvirt' and was only now added, please _logout_ + _login_ now)
+
+Start libvirt service and make it start automatically at boot:
+```
+$ sudo systemctl enable libvirtd
+$ sudo systemctl start libvirtd
+```
+
+Give user permission to the libvirt socket:
+
+`$ sudo setfacl -m user:$USER:rw /var/run/libvirt/libvirt-sock`
+
+Install [virt-manager](https://virt-manager.org) (optional, but recommended GUI to manage virtual machines):
+`$ sudo apt -y install virt-manager`
+
+Install Vagrant and libvirt provider plugin
+```
+$ sudo apt -y install vagrant
+$ vagrant plugin install vagrant-libvirt
+```
+
+Install git (if not already installed):
+
+`$ sudo apt -y install git`
+
+***
+You should be now set. Please continue to [Set-up](https://github.com/NatLibFi/NDL-VuFind2-Vagrant/tree/qemu-combined#set-up).
