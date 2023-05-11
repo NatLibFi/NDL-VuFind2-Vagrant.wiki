@@ -1,3 +1,5 @@
+## Installation
+
 Installation has been tested on Ubuntu based Linux Mint so at Debian derivatives should work. If using other type of Linux adjust to your needs
 
 First check for kvm compatibility:
@@ -8,7 +10,8 @@ if _kvm-ok_ command is not avalailable, try this (should see '1' or 'Y' or simil
 
 `$ egrep -c '(vmx|svm)' /proc/cpuinfo`
 
-***
+<br>
+
 If KVM is supported you can continue. If not, there is no point in continuing and you need to solve the the KVM support issue first.
 ***
 
@@ -49,5 +52,17 @@ Install git (if not already installed):
 
 `$ sudo apt -y install git`
 
-***
+<br>
+
 You should now be set. Continue to [Set-up](https://github.com/NatLibFi/NDL-VuFind2-Vagrant/tree/qemu-combined#set-up).
+
+---
+
+<br>
+
+## libvirt Configuration
+* Change [EnableNFS](https://github.com/NatLibFi/NDL-VuFind2-Vagrant/blob/master/VagrantConf.rb.sample#L31) to `true`
+* Change [NFSVersion](https://github.com/NatLibFi/NDL-VuFind2-Vagrant/blob/master/VagrantConf.rb.sample#L39) to `4` (`3` might also work)
+* Change [VMProvider](https://github.com/NatLibFi/NDL-VuFind2-Vagrant/blob/master/VagrantConf.rb.sample#L48) to `libvirt`
+
+All done. Continue to [Use](https://github.com/NatLibFi/NDL-VuFind2-Vagrant#use).
