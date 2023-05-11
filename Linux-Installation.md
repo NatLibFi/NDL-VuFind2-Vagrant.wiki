@@ -50,4 +50,4 @@ Install git (if not already installed):
 `$ sudo apt -y install git`
 
 ***
-You should be now set. Please continue to [Set-up](https://github.com/NatLibFi/NDL-VuFind2-Vagrant/tree/qemu-combined#set-up).
+You should now be set. Continue to [Set-up](https://github.com/NatLibFi/NDL-VuFind2-Vagrant/tree/qemu-combined#set-up).
