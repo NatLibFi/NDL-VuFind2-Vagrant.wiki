@@ -1,18 +1,18 @@
 ## Installation
 
-Installation has been tested on Ubuntu based Linux Mint so at Debian derivatives should work. If using other type of Linux adjust to your needs
+Installation has been tested on Ubuntu based Linux Mint so other Debian derivatives will most likely work. If using other type of Linux adjust the commands to your needs.
 
 First check for kvm compatibility:
 
 `$ sudo kvm-ok`
 
-if _kvm-ok_ command is not avalailable, try this (should see '1' or 'Y' or similar):
+if _kvm-ok_ command is not available, you can also try (should return '1' or 'Y'):
 
 `$ egrep -c '(vmx|svm)' /proc/cpuinfo`
 
 <br>
 
-If KVM is supported you can continue. If not, there is no point in continuing and you need to solve the the KVM support issue first.
+If KVM is supported you can continue. If not, the KVM support issue needs to be solved first.
 ***
 
 Install KVM:
@@ -27,7 +27,7 @@ Add user to libvirt group:
 
 `$ sudo adduser $USER libvirt`
 
-**Note**: if $USER was not member of 'libvirt' and was only now added, please _logout_ + _login_ now)
+**Note**: if $USER was not a member of 'libvirt' and was only now added, please _logout_ + _login_ before continuing)
 
 Start libvirt service and make it start automatically at boot:
 ```
@@ -40,6 +40,7 @@ Give user permission to the libvirt socket:
 `$ sudo setfacl -m user:$USER:rw /var/run/libvirt/libvirt-sock`
 
 Install [virt-manager](https://virt-manager.org) (optional, but recommended GUI to manage virtual machines):
+
 `$ sudo apt -y install virt-manager`
 
 Install Vagrant and libvirt provider plugin
