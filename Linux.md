@@ -57,6 +57,12 @@ Install git (if not already installed):
 
 You should now be set. Continue to [Set-up](https://github.com/NatLibFi/NDL-VuFind2-Vagrant/tree/qemu-combined#set-up).
 
+<br>
+
+**Note**: Vagrant plugins need to be kept manually updated so when needed or suggested do run:
+
+`$ vagrant plugin update`
+
 ---
 
 <br>
