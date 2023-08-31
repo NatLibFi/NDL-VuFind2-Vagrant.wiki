@@ -33,7 +33,7 @@ That's it. Continue to [Set-up](https://github.com/NatLibFi/NDL-VuFind2-Vagrant#
 
 <br>
 
-**Note**: When using Homebrew it is strongly advised to keep the installations upgraded so from time to time do run:
+**Note**: When using Homebrew it is strongly advised to keep the installations upgraded, so from time to time, do run:
 
 `% brew update`  
 `% brew upgrade`
