@@ -59,7 +59,7 @@ You should now be set. Continue to [Set-up](https://github.com/NatLibFi/NDL-VuFi
 
 <br>
 
-**Note**: Vagrant plugins need to be kept manually updated so when needed or suggested do run:
+**Note**: Vagrant plugins need to be kept manually updated, so when needed or suggested, do run:
 
 `$ vagrant plugin update`
 
