@@ -1,7 +1,7 @@
 ## Installation
-You can install Vagrant and QEMU however you wish. However, Homebrew is a convenient way to handle installations on macOS and is strongly recommended to make things simple.
+You can install Vagrant and QEMU however you wish. However, [Homebrew](https://brew.sh) is a convenient way to handle installations on macOS and is strongly recommended to make things simple.
 
-Homebrew needs Xcode Command Line Tools to be installed first:
+Homebrew needs [Xcode Command Line Tools](https://mac.install.guide/commandlinetools/index.html) to be installed first. Current Homebrew installations should take this into consideration automatically so you may also try skipping this step:
 
 `% xcode-select --install`
 
