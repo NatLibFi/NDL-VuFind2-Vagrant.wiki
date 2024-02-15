@@ -54,7 +54,7 @@ Also, remember to keep the Vagrant plugins updated by running:
 
 If the second option does not work/not enough permissions (e.g. centrally managed workstation) you can use RSync instead of SMB-sharing:
 * Change [QemuSharing](https://github.com/NatLibFi/NDL-VuFind2-Vagrant/blob/master/VagrantConf.rb.sample#L88) to `rsync`
-* Change [RSYNC](https://github.com/NatLibFi/NDL-VuFind2-Vagrant/blob/master/ubuntu.conf.sample#L32) to `true`
+* Change [RSYNC](https://github.com/NatLibFi/NDL-VuFind2-Vagrant/blob/master/dev.conf.sample#L32) to `true`
 
 <br>
 
@@ -69,7 +69,7 @@ You are set. Continue to [Use](https://github.com/NatLibFi/NDL-VuFind2-Vagrant#u
 
 If the second option does not work/not enough permissions (e.g. centrally managed workstation) you can use RSync instead of SMB-sharing:
 * Change [QemuSharing](https://github.com/NatLibFi/NDL-VuFind2-Vagrant/blob/master/VagrantConf.rb.sample#L88) to `rsync`
-* Change [RSYNC](https://github.com/NatLibFi/NDL-VuFind2-Vagrant/blob/master/ubuntu.conf.sample#L32) to `true`
+* Change [RSYNC](https://github.com/NatLibFi/NDL-VuFind2-Vagrant/blob/master/dev.conf.sample#L32) to `true`
 
 <br>
 
