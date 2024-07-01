@@ -48,7 +48,7 @@ Also, remember to keep the Vagrant plugins updated by running:
 
 ## QEMU Configuration
 
-### Intel Mac
+### Intel CPU Mac
 * Change [VMProvider](https://github.com/NatLibFi/NDL-VuFind2-Vagrant/blob/master/VagrantConf.rb.sample#L48) to `qemu`
 * Use the account password in [NT compatible format](https://github.com/ppggff/vagrant-qemu#3-vagrant-smb-synced-folders-require-the-account-password-to-be-stored-in-an-nt-compatible-format)
 
@@ -62,7 +62,7 @@ You are set. Continue to [Use](https://github.com/NatLibFi/NDL-VuFind2-Vagrant#u
 
 ---
 
-### Apple M1/M2 Mac
+### Apple Silicon CPU Mac
 * Change [VMProvider](https://github.com/NatLibFi/NDL-VuFind2-Vagrant/blob/master/VagrantConf.rb.sample#L48) to `qemu`
 * Change [QemuHostCPU](https://github.com/NatLibFi/NDL-VuFind2-Vagrant/blob/master/VagrantConf.rb.sample#L82) to `arm`
 * Use the account password in [NT compatible format](https://github.com/ppggff/vagrant-qemu#3-vagrant-smb-synced-folders-require-the-account-password-to-be-stored-in-an-nt-compatible-format)
