@@ -55,6 +55,8 @@ Also, remember to keep the Vagrant plugins updated by running:
 If the account password cannot be set to NT compatible format (not enough permissions when using e.g. a centrally managed computer) you can use RSync instead of SMB-sharing:
 * Change [QemuSharing](https://github.com/NatLibFi/NDL-VuFind2-Vagrant/blob/master/VagrantConf.rb.sample#L88) to `rsync`
 * Change [RSYNC](https://github.com/NatLibFi/NDL-VuFind2-Vagrant/blob/master/dev.conf.sample#L32) to `true`
+* Install the vagrant-gatling-rsync plugin  
+`% vagrant plugin install vagrant-gatling-rsync`
 
 <br>
 
@@ -70,6 +72,8 @@ You are set. Continue to [Use](https://github.com/NatLibFi/NDL-VuFind2-Vagrant#u
 If the account password cannot be set to NT compatible format (not enough permissions when using e.g. a centrally managed computer) you can use RSync instead of SMB-sharing:
 * Change [QemuSharing](https://github.com/NatLibFi/NDL-VuFind2-Vagrant/blob/master/VagrantConf.rb.sample#L88) to `rsync`
 * Change [RSYNC](https://github.com/NatLibFi/NDL-VuFind2-Vagrant/blob/master/dev.conf.sample#L32) to `true`
+* Install the vagrant-gatling-rsync plugin  
+`% vagrant plugin install vagrant-gatling-rsync`
 
 <br>
 
