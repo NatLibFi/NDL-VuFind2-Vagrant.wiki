@@ -28,6 +28,7 @@ Install Vagrant QEMU provider plugin:
 `% vagrant plugin install vagrant-qemu`
 
 <br>
+
 Due to macOS updates breaking open port check on macOS 15.8+/26.7+/27.0+ it is necessary to copy the workaround script for the time being:
 `% cp Vagrantfile.macs-fix ~/.vagrant.d/Vagrantfile`
 
