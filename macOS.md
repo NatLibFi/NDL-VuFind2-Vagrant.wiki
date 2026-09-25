@@ -31,6 +31,7 @@ Install Vagrant QEMU provider plugin:
 Due to macOS updates breaking open port check on macOS 15.8+/26.7+/27.0+ it is necessary to copy the workaround script for the time being:
 `% cp Vagrantfile.macs-fix ~/.vagrant.d/Vagrantfile`
 
+<br>
 
 That's it. Continue to [Set-up](https://github.com/NatLibFi/NDL-VuFind2-Vagrant#set-up).
 
