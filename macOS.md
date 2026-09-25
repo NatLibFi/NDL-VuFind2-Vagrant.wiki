@@ -28,6 +28,8 @@ Install Vagrant QEMU provider plugin:
 `% vagrant plugin install vagrant-qemu`
 
 <br>
+Due to macOS updates breaking open port check on macOS 15.8+/26.7+/27.0+ it is necessary to copy the workaround script for the time being:
+`% cp Vagrantfile.macs-fix ~/.vagrant.d/Vagrantfile`
 
 That's it. Continue to [Set-up](https://github.com/NatLibFi/NDL-VuFind2-Vagrant#set-up).
 
@@ -72,8 +74,10 @@ You are set. Continue to [Use](https://github.com/NatLibFi/NDL-VuFind2-Vagrant#u
 If the account password cannot be set to NT compatible format (not enough permissions when using e.g. a centrally managed computer) you can use RSync instead of SMB-sharing:
 * Change [QemuSharing](https://github.com/NatLibFi/NDL-VuFind2-Vagrant/blob/master/VagrantConf.rb.sample#L88) to `rsync`
 * Change [RSYNC](https://github.com/NatLibFi/NDL-VuFind2-Vagrant/blob/master/dev.conf.sample#L32) to `true`
+
+(Optionally you can also try using the gatling-rsync plugin instead of the build-in rsync, but the usefulness may vary so this is not really recommended:
 * Install the vagrant-gatling-rsync plugin  
-`% vagrant plugin install vagrant-gatling-rsync`
+`% vagrant plugin install vagrant-gatling-rsync`)
 
 <br>
 
