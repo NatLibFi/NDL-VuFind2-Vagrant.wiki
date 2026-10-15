@@ -39,9 +39,9 @@ That's it. Continue to [Set-up](https://github.com/NatLibFi/NDL-VuFind2-Vagrant#
 <br>
 
 **Note**: When using Homebrew it is strongly advised to keep the installations upgraded, so from time to time, do run:
-
-`% brew update`  
+  
 `% brew upgrade`
+`% brew cleanup` (optional, removes unneeded packages)
 
 Also, remember to keep the Vagrant plugins updated by running:
 
