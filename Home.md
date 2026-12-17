@@ -15,7 +15,7 @@ Alternatively, you can use
 (undo with _--no-skip-worktree_ option)
 
 or
->git update-index --assume-unchanged composer.lock package-lock.json`
+>git update-index --assume-unchanged composer.lock package-lock.json
 
 should either suit your needs better.
 
