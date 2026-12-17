@@ -7,7 +7,7 @@ Windows use is untested and mentioned only as a small courtesy. If you still wan
 
 ---
 Top Tip:  
-Add the files *composer.lock* and *package-lock.json* to the _.git/info/exlude_ file as they will/might change during installation.
+Add the files *composer.lock* and *package-lock.json* to the _.git/info/exlude_ file as they will/might change during the VM provision scripts running after `vagrant up`.
 
 Alternatively, you can use 
 > git update-index --skip-worktree composer.lock package-lock.json
